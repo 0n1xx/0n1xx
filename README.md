@@ -1,9 +1,12 @@
 # Hi, I'm Vlad Sakharov 👋
 I'm a Data Analyst / Full-stack Developer with over two years of professional experience at **Ozon Fintech** and **Karpov Courses**, where I designed production data pipelines, conducted in-depth analyses, and delivered actionable insights to stakeholders.
 I've been passionate about data since I was 17 — turning raw information into clear answers through queries, automation, or visualization has always excited me.
-Currently studying **Computer Programming** at **Georgian College** (Ontario, Canada) to strengthen my full-stack development skills. Combining a strong analytical background with hands-on programming allows me to build complete, end-to-end solutions — from data ingestion to interactive web applications. Most recently I picked up **Go** and built [Soundcheck](https://getsoundcheck.cc), a concert-alert service, in a week.
+Currently studying **Computer Programming** at **Georgian College** (Ontario, Canada) to strengthen my full-stack development skills. Combining a strong analytical background with hands-on programming allows me to build complete, end-to-end solutions — from data ingestion to interactive web and mobile applications. Most recently I built a native Android app in **Kotlin** with Firebase ([WeatherNow](https://github.com/0n1xx/WeatherNow)) and picked up **Go** to build [Soundcheck](https://getsoundcheck.cc), a concert-alert service, in a week.
 
 ## 🔧 Technologies & Tools
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) 
@@ -115,6 +118,31 @@ Full-stack PHP/MySQL e-commerce store.
 
 **Stack:** PHP · MySQL · HTML · CSS · JavaScript · Railway
 
+### Mobile Development
+
+___
+
+**WeatherNow — Native Android Weather App**
+
+[![Repo](https://img.shields.io/badge/GitHub-WeatherNow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/0n1xx/WeatherNow)
+[![Kotlin](https://img.shields.io/badge/Built%20with-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](#)
+[![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)](#)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/0n1xx/WeatherNow/main/docs/screenshots/overview.png" alt="WeatherNow screens: search, weather details, saved locations, dark mode and settings" width="100%" />
+</p>
+
+Native Android app for checking live weather in any city and saving favourite locations to the cloud so they follow you across devices. Final project of my Mobile & Pervasive Computing course at Georgian College.
+
+- **Auth** — Firebase Authentication (email / password) with input validation, friendly error messages and automatic session restore
+- **Live search** — results update as you type, and an in-flight request is cancelled when the text changes so a slow old response never overwrites a newer one
+- **Saved locations** — stored per user in Cloud Firestore with a real-time snapshot listener and owner-only security rules
+- **Settings** — °C / °F switch and light / dark theme, saved with `SharedPreferences` and applied app-wide at launch
+- **Architecture** — MVVM (View → ViewModel → Repository → Model) with `LiveData`; only the repositories talk to the network or Firebase
+- **Kotlin** — data classes, `object` singletons, `when` expressions, null safety, functions as parameters, and collection functions
+
+**Stack:** Kotlin · Android · MVVM · LiveData · Material 3 · Firebase Auth · Cloud Firestore · OkHttp · WeatherAPI
+
 ### 📢 Content & Community
 - YouTube: [How Requirements for Junior Data Analysts Changed](https://www.youtube.com/watch?v=l23LHX4G5iM&t=2s)
 
@@ -125,6 +153,6 @@ Full-stack PHP/MySQL e-commerce store.
 ### 📊 GitHub Stats
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0n1xx&theme=monokai" alt="Profile Details" />
 
-Thanks for visiting! I'm always open to discussing data engineering, web development, or potential opportunities.
+Thanks for visiting! I'm always open to discussing data engineering, web development, mobile development, or potential opportunities.
 
 — Vlad
