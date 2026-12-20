@@ -1,12 +1,10 @@
 # Hi, I'm Vlad Sakharov 👋
-I'm a Data Analyst / Full-stack Developer with over two years of professional experience at **Ozon Fintech** and **Karpov Courses**, where I designed production data pipelines, conducted in-depth analyses, and delivered actionable insights to stakeholders.
+I'm a Full-Stack Developer at **Georgian College Research & Innovation** and a recent graduate of the **Computer Programming** program at **Georgian College** (Ontario, Canada). Before that I spent over two years as a Data Analyst at **Ozon Fintech** and **Karpov Courses**, where I designed production data pipelines, conducted in-depth analyses, and delivered actionable insights to stakeholders.
 I've been passionate about data since I was 17 — turning raw information into clear answers through queries, automation, or visualization has always excited me.
-Currently studying **Computer Programming** at **Georgian College** (Ontario, Canada) to strengthen my full-stack development skills. Combining a strong analytical background with hands-on programming allows me to build complete, end-to-end solutions — from data ingestion to interactive web and mobile applications. Most recently I built a native Android app in **Kotlin** with Firebase ([WeatherNow](https://github.com/0n1xx/WeatherNow)) and picked up **Go** to build [Soundcheck](https://getsoundcheck.cc), a concert-alert service, in a week.
+Combining a strong analytical background with hands-on programming allows me to build complete, end-to-end solutions — from data ingestion to interactive web and mobile applications. Most recently I built a native Android app in **Kotlin** with Firebase [WeatherNow](https://github.com/0n1xx/WeatherNow) and picked up **Go** to build [Soundcheck](https://getsoundcheck.cc), a concert-alert service, in a week.
 
 ## 🔧 Technologies & Tools
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) 
@@ -141,7 +139,7 @@ Native Android app for checking live weather in any city and saving favourite lo
 - **Architecture** — MVVM (View → ViewModel → Repository → Model) with `LiveData`; only the repositories talk to the network or Firebase
 - **Kotlin** — data classes, `object` singletons, `when` expressions, null safety, functions as parameters, and collection functions
 
-**Stack:** Kotlin · Android · MVVM · LiveData · Material 3 · Firebase Auth · Cloud Firestore · OkHttp · WeatherAPI
+**Stack:** Kotlin · Android · MVVM · Firebase Auth · Cloud Firestore · OkHttp · WeatherAPI
 
 ### 📢 Content & Community
 - YouTube: [How Requirements for Junior Data Analysts Changed](https://www.youtube.com/watch?v=l23LHX4G5iM&t=2s)
